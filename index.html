@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>欢迎回家</title>
+    <style>
+        body{
+            /* 中式红窗帘背景 */
+            background: linear-gradient(90deg, #990000, #cc0000, #990000);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .title{
+            font-size: 48px;
+            font-weight: bold;
+            color: #fff800;
+            margin-bottom: 30px;
+        }
+        .sub{
+            font-size: 28px;
+            color: #ffffff;
+        }
+        .box{
+            position: relative;
+            padding: 40px 80px;
+            border-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Cpath fill='%23e63946' d='M20 0L40 20L20 40L0 20z'/%3E%3C/svg%3E") 20;
+            border-width: 20px;
+            border-style: solid;
+        }
+        .fire{
+            position: absolute;
+            font-size: 30px;
+        }
+        .f1{top:-15px;left:-30px;}
+        .f2{top:-15px;right:-30px;}
+        .f3{bottom:-15px;left:-30px;}
+        .f4{bottom:-15px;right:-30px;}
+    </style>
+</head>
+<body>
+    <div class="box">
+        <div class="fire f1">🎆</div>
+        <div class="fire f2">🎆</div>
+        <div class="fire f3">🎆</div>
+        <div class="fire f4">🎆</div>
+        <div class="title">欢迎回到大东北</div>
+        <div class="sub">欢迎大姑二姑回家</div>
+    </div>
+</body>
+</html>
